@@ -6,6 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A06B85862FFD8FF900BA78C7 /* dictionary.json in Resources */ = {isa = PBXBuildFile; fileRef = A06B85852FFD8FF900BA78C7 /* dictionary.json */; };
+		A06B85A12FFDD7B700BA78C7 /* FolderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B85A02FFDD54600BA78C7 /* FolderDetailView.swift */; };
+		A06B85A22FFDD7BD00BA78C7 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B859F2FFDD53100BA78C7 /* LibraryView.swift */; };
+		A06B85A32FFDD7C200BA78C7 /* FolderPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B859E2FFDD51700BA78C7 /* FolderPickerView.swift */; };
+		A06B85A42FFDD7C700BA78C7 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B859C2FFDD4E800BA78C7 /* HomeView.swift */; };
+		A06B85A52FFDD7CD00BA78C7 /* WordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B859D2FFDD50000BA78C7 /* WordDetailView.swift */; };
+		A06B85A62FFDD7D400BA78C7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B859B2FFDD4D000BA78C7 /* ContentView.swift */; };
+		A06B85A72FFDD7D900BA78C7 /* DictionaryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B859A2FFDD4B800BA78C7 /* DictionaryManager.swift */; };
+		A06B85A82FFDD7DE00BA78C7 /* OfflineDictionaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B85962FFDD44900BA78C7 /* OfflineDictionaryApp.swift */; };
+		A06B85A92FFDD7E200BA78C7 /* FavoriteWord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B85992FFDD49A00BA78C7 /* FavoriteWord.swift */; };
+		A06B85AA2FFDD7E700BA78C7 /* Folder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B85982FFDD48100BA78C7 /* Folder.swift */; };
+		A0CB7FC82FFDD8FD0026E5F2 /* Word.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06B85972FFDD46F00BA78C7 /* Word.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A072375F2FFCE06C00FE71C7 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,17 +39,24 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A06B85852FFD8FF900BA78C7 /* dictionary.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = dictionary.json; sourceTree = "<group>"; };
+		A06B85962FFDD44900BA78C7 /* OfflineDictionaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineDictionaryApp.swift; sourceTree = "<group>"; };
+		A06B85972FFDD46F00BA78C7 /* Word.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Word.swift; sourceTree = "<group>"; };
+		A06B85982FFDD48100BA78C7 /* Folder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Folder.swift; sourceTree = "<group>"; };
+		A06B85992FFDD49A00BA78C7 /* FavoriteWord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteWord.swift; sourceTree = "<group>"; };
+		A06B859A2FFDD4B800BA78C7 /* DictionaryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryManager.swift; sourceTree = "<group>"; };
+		A06B859B2FFDD4D000BA78C7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A06B859C2FFDD4E800BA78C7 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A06B859D2FFDD50000BA78C7 /* WordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordDetailView.swift; sourceTree = "<group>"; };
+		A06B859E2FFDD51700BA78C7 /* FolderPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderPickerView.swift; sourceTree = "<group>"; };
+		A06B859F2FFDD53100BA78C7 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		A06B85A02FFDD54600BA78C7 /* FolderDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderDetailView.swift; sourceTree = "<group>"; };
 		A07237512FFCE06A00FE71C7 /* OfflineDictionary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OfflineDictionary.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A072375E2FFCE06C00FE71C7 /* OfflineDictionaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineDictionaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A07237682FFCE06C00FE71C7 /* OfflineDictionaryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OfflineDictionaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A07237532FFCE06A00FE71C7 /* OfflineDictionary */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = OfflineDictionary;
-			sourceTree = "<group>";
-		};
 		A07237612FFCE06C00FE71C7 /* OfflineDictionaryTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = OfflineDictionaryTests;
@@ -72,10 +94,45 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A06B85932FFDD3E400BA78C7 /* OfflineDictionary */ = {
+			isa = PBXGroup;
+			children = (
+				A06B85A02FFDD54600BA78C7 /* FolderDetailView.swift */,
+				A06B859F2FFDD53100BA78C7 /* LibraryView.swift */,
+				A06B859E2FFDD51700BA78C7 /* FolderPickerView.swift */,
+				A06B859D2FFDD50000BA78C7 /* WordDetailView.swift */,
+				A06B859C2FFDD4E800BA78C7 /* HomeView.swift */,
+				A06B859B2FFDD4D000BA78C7 /* ContentView.swift */,
+				A06B859A2FFDD4B800BA78C7 /* DictionaryManager.swift */,
+				A06B85962FFDD44900BA78C7 /* OfflineDictionaryApp.swift */,
+				A06B85952FFDD43300BA78C7 /* Models */,
+				A06B85942FFDD42500BA78C7 /* Resources */,
+			);
+			path = OfflineDictionary;
+			sourceTree = "<group>";
+		};
+		A06B85942FFDD42500BA78C7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A06B85852FFD8FF900BA78C7 /* dictionary.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A06B85952FFDD43300BA78C7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A06B85992FFDD49A00BA78C7 /* FavoriteWord.swift */,
+				A06B85982FFDD48100BA78C7 /* Folder.swift */,
+				A06B85972FFDD46F00BA78C7 /* Word.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		A07237482FFCE06A00FE71C7 = {
 			isa = PBXGroup;
 			children = (
-				A07237532FFCE06A00FE71C7 /* OfflineDictionary */,
+				A06B85932FFDD3E400BA78C7 /* OfflineDictionary */,
 				A07237612FFCE06C00FE71C7 /* OfflineDictionaryTests */,
 				A072376B2FFCE06C00FE71C7 /* OfflineDictionaryUITests */,
 				A07237522FFCE06A00FE71C7 /* Products */,
@@ -106,9 +163,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				A07237532FFCE06A00FE71C7 /* OfflineDictionary */,
 			);
 			name = OfflineDictionary;
 			packageProductDependencies = (
@@ -212,6 +266,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A06B85862FFD8FF900BA78C7 /* dictionary.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +291,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A06B85A22FFDD7BD00BA78C7 /* LibraryView.swift in Sources */,
+				A06B85AA2FFDD7E700BA78C7 /* Folder.swift in Sources */,
+				A06B85A42FFDD7C700BA78C7 /* HomeView.swift in Sources */,
+				A06B85A62FFDD7D400BA78C7 /* ContentView.swift in Sources */,
+				A06B85A52FFDD7CD00BA78C7 /* WordDetailView.swift in Sources */,
+				A06B85A12FFDD7B700BA78C7 /* FolderDetailView.swift in Sources */,
+				A0CB7FC82FFDD8FD0026E5F2 /* Word.swift in Sources */,
+				A06B85A72FFDD7D900BA78C7 /* DictionaryManager.swift in Sources */,
+				A06B85A32FFDD7C200BA78C7 /* FolderPickerView.swift in Sources */,
+				A06B85A82FFDD7DE00BA78C7 /* OfflineDictionaryApp.swift in Sources */,
+				A06B85A92FFDD7E200BA78C7 /* FavoriteWord.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
